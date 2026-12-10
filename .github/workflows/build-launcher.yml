@@ -21,3 +21,9 @@ jobs:
         with:
           name: melee-nx-launcher
           path: "**/*.nro"
+      - name: Upload Melee NX Launcher
+        uses: actions/upload-artifact@v4
+        with:
+          name: melee-nx-launcher
+          path: '**/melee-nx-launcher.nro'
+          if-no-files-found: error
